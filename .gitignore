@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+models/
+!.models/bge-m3/
+*.onnx
+!.onnx/model_quantized.onnx
+qdrant_data/
+*.log
+.DS_Store
